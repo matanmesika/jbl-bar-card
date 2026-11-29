@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-11-29
+
+### Fixed
+
+- Confirmation dialog surface and blur follow the theme's popup/dialog variables, with the existing opaque fallback when the theme defines neither.
+
 ### Changed
 
 - README: the card is now in the default HACS catalog, so installation starts with searching for
