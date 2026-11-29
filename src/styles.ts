@@ -33,8 +33,7 @@ export const sharedStyles = css`
     --jbl-border: var(--divider-color, rgba(127, 127, 127, 0.24));
     --jbl-surface: var(--secondary-background-color, rgba(127, 127, 127, 0.08));
     --jbl-card-bg: var(--ha-card-background, var(--card-background-color, #fff));
-    /* An opaque surface: glass themes make --ha-card-background (and sometimes card-background-color) translucent. */
-    --jbl-solid-bg: var(--primary-background-color, #fff);
+    --jbl-dialog-bg: var(--ha-dialog-surface-background, var(--ha-card-background, var(--card-background-color, #fff)));
     --jbl-radius: var(--ha-card-border-radius, var(--ha-border-radius-lg, 12px));
     --jbl-radius-sm: 8px;
     --jbl-error: var(--error-color, #db4437);
@@ -660,9 +659,10 @@ export const cardStyles = css`
     z-index: 2;
   }
   .dialog {
-    /* Opaque even in glass themes: a solid base under the theme's card colour. */
-    background-color: var(--jbl-solid-bg);
-    background-image: linear-gradient(var(--card-background-color, transparent), var(--card-background-color, transparent));
+    background: var(--jbl-dialog-bg);
+    background-image: none;
+    backdrop-filter: var(--ha-dialog-surface-backdrop-filter, var(--ha-card-backdrop-filter, none));
+    -webkit-backdrop-filter: var(--ha-dialog-surface-backdrop-filter, var(--ha-card-backdrop-filter, none));
     color: var(--jbl-text);
     border-radius: var(--jbl-radius);
     padding: 16px;
