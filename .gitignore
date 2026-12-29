@@ -1,5 +1,6 @@
 node_modules/
-dist/
+dist/*
+!dist/jbl-bar-card.js
 coverage/
 *.log
 .DS_Store
